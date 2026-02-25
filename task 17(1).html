@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Check the number is Palindrome
+        function isPalindrome(n){
+            let number = String(n);
+            let result =number.split("").reverse().join("");
+            return result === number;
+        }
+        console.log(isPalindrome(1234321));
+    </script>
+    
+
+    <script>
+        //swap two numbers
+        let a =5;
+        let b=10;
+        console.log(a,b);
+        [a,b] = [b,a];
+        console.log(a,b);
+    </script>
+
+    <script>
+        //Remove Duplicates from strings
+        let str ="aabbcc";
+        let newStr =[...new Set(str)].join("");
+        console.log(newStr);
+    </script>
+    
+</body>
+</html>
